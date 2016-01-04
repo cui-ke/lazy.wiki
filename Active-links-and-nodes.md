@@ -151,7 +151,8 @@ This one adds 5 to the birth date of an artist (very useful indeed!).
       )
       from artist selected by ano=w
 
-8.2.2	Using the Input Values as Parameters
+#### Using the Input Values as Parameters
+
 The input values can be used as parameters to the destination node. For instance, the following node reads attribute values for a new artist, creates a tuple when the button is clicked, and then jump to a node that displays the newly created artist.
 
     node mw_new_Artist_2
@@ -181,15 +182,18 @@ Active nodes offer yet another means to update the database when navigating a hy
 
 Actions can be either insertions, deletions, or updates expressed with the following syntax:
 Insertion
+
 	insert tablename [ attribute1 : value1, ..., attributen : valuen]
 
 it corresponds to the SQL statement insert into tablename(attribute1, ..., attribute) values(value1, ..., valuen)
 
 Deletion
+
 	delete tablename ( condition )
 
 corresponds to the SQL statement delete from tablename where condition.
 Update
+
 	update tablename ( conditions) set [attribute1 : value1, …, attributen : valuen]
 
 corresponds to the SQL statement update tablename set attribute1 = value1, …, attributen = valuen where condition.
