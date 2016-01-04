@@ -62,7 +62,7 @@ Example. The purpose of the following node schema is to display a list of artist
     from artist
         selected by birthdate >= d order by name
 
-An instance of this node will contain a title (the <h2> element) followed by an unnumbered list (<ul>) of artists. A typical instance of this schema (with d = 1880) looks like
+An instance of this node will contain a title (the `<h2>` element) followed by an unnumbered list (`<ul>`) of artists. A typical instance of this schema (with d = 1880) looks like
  
 
 The non-tuple elements may also contain the usual aggregate functions sum, avg, count, min, and max, applied to table attributes.
