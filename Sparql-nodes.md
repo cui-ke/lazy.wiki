@@ -91,7 +91,8 @@ A node definition node n[P] contentPart fromPart is translated to
 * a query template string Query
 
 Instantiation of a node with parameter values v1 , ... , vk . The parameter values are character sequences that represent RDF nodes according to the RDF/SPARQL syntax, either literal (number or “string” or “lexical-form”^^type or NIL or true/false) or resources (<iri> or prefix:suffix). The node content is obtained as follows
-1.	the parameter placeholders in the query template are replaced by the parameter values.
-2.	the query is executed
-3.	for each query answer (variable assignment) the output template is instantiated by replacing the SPARQL variable placeholders by their value in the answer and each parameter or Lazy variable by its value
+
+1. the parameter placeholders in the query template are replaced by the parameter values.
+2. the query is executed
+3. for each query answer (variable assignment) the output template is instantiated by replacing the SPARQL variable placeholders by their value in the answer and each parameter or Lazy variable by its value
 
