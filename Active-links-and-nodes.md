@@ -185,18 +185,25 @@ Insertion
 
 	insert tablename [ attribute1 : value1, ..., attributen : valuen]
 
-it corresponds to the SQL statement insert into tablename(attribute1, ..., attribute) values(value1, ..., valuen)
+it corresponds to the SQL statement 
+
+    insert into tablename(attribute1, ..., attribute) values(value1, ..., valuen)
 
 Deletion
 
-	delete tablename ( condition )
+    delete tablename ( condition )
 
-corresponds to the SQL statement delete from tablename where condition.
+corresponds to the SQL statement 
+
+    delete from tablename where condition.
+
 Update
 
-	update tablename ( conditions) set [attribute1 : value1, …, attributen : valuen]
+    update tablename ( conditions) set [attribute1 : value1, …, attributen : valuen]
 
-corresponds to the SQL statement update tablename set attribute1 = value1, …, attributen = valuen where condition.
+corresponds to the SQL statement 
+
+    update tablename set attribute1 = value1, …, attributen = valuen where condition.
 
 Pre-actions are particularly useful when updating the database requires several actions on different tables. In addition, these actions can act on the database "behind the scene", without the user even noticing that his or her navigation did something on the database. For instance, to log the accesses to a particular node, we could write the following node:
 
