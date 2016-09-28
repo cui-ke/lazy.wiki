@@ -1,9 +1,11 @@
 # 2	Installation
 ## 2.1	Requirements
-Since Lazy is entirely written in Java you need a Java 1.4 run-time environment installed on your machine (you can get it from Java soft http://java.sun.com). Lazy does not work with Java 1.3 or earlier versions because it uses the new Java encryption scheme.
-The Lazy node server is a servlet application. So you need a servlet container (server). You can either use the tomcat servlet container that comes with the Lazy distribution or download a more recent version from (http://jakarta.apache.org/).
+Since Lazy is entirely written in Java you need a Java 1.4 or more recent run-time environment installed on your machine. 
+
+The Lazy node server is a servlet application that runs within a tomcat servlet container. Tomcat can be downloaded from https://tomcat.apache.org/ .
+
 ## 2.2	Downloading and installing
-Download the zip file from http://cui.unige.ch/isi/lazy4/download
+Download the zip file https://github.com/gfalquet/lazy/archive/master.zip
 
 1. Unzip or gunzip the file into some directory. This should create a new directory named lazy-x.y (x.y is the version number) that contains the following subdirectories :
 
@@ -49,11 +51,11 @@ Unix/Linux/MacOSX with cshell
 
 Place the following lines in your .login or .bash_profile:
 
-export LAZY_HOME=your lazy home directory
-export TOMCAT_HOME=$LAZY_HOME/tomcat
+    export LAZY_HOME=your lazy home directory 
+    export TOMCAT_HOME=$LAZY_HOME/tomcat
        ### or your own tomcat home
-export JAVA_HOME=your java installation directory
-source $LAZY_HOME/bin/lazyenv.sh
+    export JAVA_HOME=your java installation directory
+    source $LAZY_HOME/bin/lazyenv.sh
 
 Windows
 
@@ -71,69 +73,71 @@ run %LAZY_HOME%\bin\lazyenv.bat
 
 Caution. Avoid white spaces and other special characters in these variables, they will probably cause errors when starting the tomcat server.
 
-
-
-
-
-
-Step 2. Start the database server
+### Step 2. Start the database server
 Open a new shell/terminal/command window and make sure the environment variables are correctly set. Then type
 
 
 Unix/Linux/MacOSX 
 	
-% runServer.sh
+    % runServer.sh
 
 
 
-Windows NT/2000/XP	
-C:> cd %LAZY_HOME%\bin
-C:> lazyenv
-C:> runServer	
+Windows 
+
+    C:> cd %LAZY_HOME%\bin
+    C:> lazyenv
+    C:> runServer	
 
 (do not close the command window!)
 
 
 
-Step3. Start the node server (with the provided tomcat servlet container)
+### Step3. Start the node server (with the provided tomcat servlet container)
+
 Open a new shell/terminal/command window and make sure the environment variables are correctly set. Then type
 
 
 
 Unix/Linux/MacOSX 
 	
-% startns.sh
+    % startns.sh
 
 
 
-Windows NT/2000/XP	
-C:> cd %LAZY_HOME%\bin
-C:> lazyenv
-C:> startns	
+Windows 
+
+    C:> cd %LAZY_HOME%\bin
+    C:> lazyenv
+    C:> startns	
 
 (do not close the command window!)
 
 
 This starts the tomcat servlet container, which is a HTTP server that manages servlets. The node server is a servlet (named lazy/ns). 
 
-Step 4. Start browsing the virtual museum
+### Step 4. Start browsing the virtual museum
 With your preferred Web browser, open the example home page at http://127.0.0.1:8080/lazy and follow the links to the generated nodes (if your Windows machine is not connected to a network, it may take some time before it realizes that it can connect to itself, sometimes more than 1 min., you can also try to stop and restart loading).
+
 You can also choose to explore the Lazy system by following the Lazy Administration link. In this case you'll need to log in as a Lazy administrator (user = admin, password = x).
-If you already use ports 8080 and 8007 for another purpose, you can select other ports in the tomcat configuration file $TOMCAT_HOME/conf/server.xml
-Step 5. Stop the node server
+
+If you already use ports 8080 and 8007 for another purpose, you can select other ports in the tomcat configuration file `$TOMCAT_HOME/conf/server.xml`
+
+### Step 5. Stop the node server
 Open a new shell/terminal/command window and make sure the environment variables are correctly set. Then type
 
 
 Unix/Linux/MacOSX 
 	
-% stopns.sh
+    % stopns.sh
 
 
 
-Windows NT/2000/XP	
-C:> cd %LAZY_HOME%\bin
-C:> lazyenv
-C:> stopns	
+Windows 
+
+    C:> cd %LAZY_HOME%\bin
+    C:> lazyenv
+    C:> stopns	
 
 
 
