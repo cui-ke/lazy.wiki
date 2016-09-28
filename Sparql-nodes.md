@@ -41,10 +41,10 @@ The following node displays 20 luxury cars from dbpedia
     limit 20
 
 The non-terminals GroupGraphPattern, GroupCondition, etc. are defined as in the SPARQL 1.1 definition (http://www.w3.org/TR/sparql11-query/) with a little extension allowing variables to be 
-* usual SPARQL variables: ?identifier
-* node parameters: identifier
-* lazy system variables [identifier], e.g. [USER]
-* lazy project internationalized strings [?identifier] 
+* usual SPARQL variables: ?_identifier_
+* node parameters: _identifier_
+* lazy system variables [_identifier_], e.g. [USER]
+* lazy project internationalized strings [?_identifier_] 
 
 Parameters may appear anywhere in a node declaration. Their actual value is either a literal (“xyz”^^type) or a URI (<xyz>). This differs from the relational implementation in which parameters are always considered as strings. 
 
