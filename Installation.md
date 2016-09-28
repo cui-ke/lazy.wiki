@@ -9,14 +9,13 @@ Download the zip file https://github.com/gfalquet/lazy/archive/master.zip
 
 1. Unzip or gunzip the file into some directory. This should create a new directory named lazy-x.y (x.y is the version number) that contains the following subdirectories :
 
-admin	Lazy source code of the interactive development and administration hyperspace
-bin	scripts to start and manage the Lazy system
-doc	documentation
-examples	example hyperspaces
-hsqldb	the hsql database engine (http://hsqldb.sourceforge.net/ ), with a demo directory that contains the data of the example Web site.
-src	the Lazy source code
-tomcat 	(part of) the tomcat servlet container from the Apache Jakartaproject (http://jakarta.apache.org/) 
-	webapps/lazy contains the lazy web application (including the lazy node server servlet)
+* admin	Lazy source code of the interactive development and administration hyperspace
+* bin	scripts to start and manage the Lazy system
+* doc	documentation
+* examples	example hyperspaces
+* hsqldb	the hsql database engine (http://hsqldb.sourceforge.net/ ), with a demo directory that contains the data of the example Web site.
+* src	the Lazy source code
+* 	webapps/lazy contains the lazy web application (including the lazy node server servlet)
 
 NOTE. If you already have a tomcat server on your machine, copy tomcat/webapps/lazy to the webapps directory of your tomcat server and restart tomcat (if required). 
 
