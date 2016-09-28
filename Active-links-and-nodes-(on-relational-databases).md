@@ -1,6 +1,6 @@
 ##Active Links
 ###Principle
-An active link is a reference link (href) that triggers a database action when clicked. In addition to usual elements, the source anchor of an active link may have one or more attribute setting elements and it must have exactly one action element. The general syntax of an active link is
+An active link is a reference link (href) that triggers a relational database action when clicked. In addition to usual elements, the source anchor of an active link may have one or more attribute setting elements and it must have exactly one action element. The general syntax of an active link is
 
     active href node_name[parameters] (standard-or-attribute-setting-or-action-elements )
 
