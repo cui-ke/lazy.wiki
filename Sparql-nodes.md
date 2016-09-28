@@ -2,7 +2,7 @@
 A semantic web project is a project, made of node schema, that gets its data from a semantic web endpoint instead of a relational database server. Since SW endpoints use a graph data model (RDF) instead of the relational model, the selection part of the SW nodes must express a graph pattern query instead of a relational query. Therefore SW nodes have a specific syntax for the selection part.
 
 #### Declaring a Semantic Web Project
-Currently the name of a SPARQL project must start with SPARQL_ . The project must have a String named “prefix:” that contains the prefixes to be used for all the project queries. A typical value for this string would be:
+Currently the name of a SPARQL project must start with the **SPARQL_** prefix. In addition, the project **must have** a String named “prefix:” (note the colon) that contains the prefixes to be used for all the project queries. A typical value for this string would be:
 
     PREFIX owl: <http://www.w3.org/2002/07/owl#> 
     PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> 
